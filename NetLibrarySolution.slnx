@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="NetLibraryClassesProject/NetLibraryClassesProject.csproj" />
+  <Project Path="NetLibraryExecuteProject/NetLibraryExecuteProject.csproj" />
+</Solution>
